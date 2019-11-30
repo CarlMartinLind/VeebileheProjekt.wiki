@@ -2,8 +2,8 @@
 Meie eesmärgiks oli luua fiktiivse jõusaali jaoks veebisait, mis oleks oma olemuselt lihtne ja minimalistlik, kuid ajaks asja ära ka päriselus. Pildid veebisaidil on lihtsalt 'kohahoidjad', sinna asemele tuleksid jõusaalist reaalselt pildid. 
 
 ##  Tiim
-Pelle Holden Porila
-Carl Lind
+* **Pelle Holden Porila**
+* **Carl Lind**
 
 ## Ülesannete jaotused
 
