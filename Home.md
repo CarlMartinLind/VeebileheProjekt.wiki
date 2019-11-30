@@ -3,7 +3,7 @@ Meie eesmärgiks oli luua fiktiivse jõusaali jaoks veebisait, mis oleks oma ole
 
 ##  Tiim
 * **Pelle Holden Porila**
-* **Carl Lind**
+* **Carl-Martin Lind**
 
 ## Ülesannete jaotused
 
